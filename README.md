@@ -1,6 +1,6 @@
 # Website studio
 
-A studio of agents that builds one website for one thing: a company, a person, a dish, a dance, whatever you name. No template, no two alike.
+A studio of agents that builds one website for one thing: a company, a person, a dish, a country, whatever you name. No template, no two alike.
 
 ```
 /website <the thing>, effort 2
