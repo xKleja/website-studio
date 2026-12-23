@@ -29,6 +29,8 @@ It gets better with the tools you have connected: MCP servers, a browser, your o
 - it downloads licensed material and installs tools inside the site's folder without asking, unless you say otherwise. It asks before it publishes, spends money or creates an account.
 - setting up connects a small guard (`tools/door.mjs`) that runs before most tool calls in this folder. It only looks at whether somebody opens the locked notes, and it sends nothing. If your app can't run such a guard, the locked room is an agreement and not a lock. What setting up writes stays on your computer.
 
+If something interrupts the work, write `/website continue`. It goes on where it stopped.
+
 ## How it decides
 
 Everything is decided from the thing alone, on [one sheet](templates/DECISION.md), before anybody thinks about how to build it. Ten ideas, of which nine die. Five completely different answers to the question what this website *is*. What it will never do. Then a critic who had no part in it writes a verdict.

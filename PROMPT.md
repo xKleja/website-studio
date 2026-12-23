@@ -195,7 +195,7 @@ Choose the simplest means that carry the idea. Every library needs a reason in o
 **What the first wave scaffolds, before any beauty and before the decision.** Most of it comes from `node tools/new.mjs`. The first wave adds the tools and the site's own `AGENTS.md`. `src/` stays empty until it is decided what the page is.
 
 ```
-DECISION.md  VERDICT.md  FACTS.md  CREDITS.md  CHANGES.md  HANDOFF.md  AGENTS.md
+DECISION.md  VERDICT.md  FACTS.md  CREDITS.md  CHANGES.md  HANDOFF.md  TEAM.md  AGENTS.md
 src/        filled after the decision; every folder has one owner
 material/   originals with a list: author, licence, address, date
 tools/      see below
@@ -234,6 +234,13 @@ Use the strongest model at high effort for making and for judging. A smaller one
 | **Critics** | nothing; they had no part in it | the three weakest things are named and scored |
 
 **Waves.** (1) Finding out and scaffolding, side by side. (2) You write the decision; idea gate; unlock. (3) The moment one will remember, alone, until it is extraordinary. (4) Everything else, side by side. (5) The whole: what lies between the parts, every way of access. (6) Judgement, repair, new eyes. (7) Release and handover. At effort 1 these are the same steps with two or three people.
+
+**When fewer agents can work at once than planned:** the team stays the same, the waves get smaller. Never merge roles to save turns if one of them judges the other. Order: what others wait for goes first, what stands alone fills the gaps. If you can have no agents at all, take the roles one after the other. Finish one, write down its result, then begin the next from what is written and not from what you remember. For judging, start as fresh as your app allows, and say in the handover that no outsider has judged it.
+
+**When the work is interrupted:** `TEAM.md` in the folder of the site always tells the truth. One line per task: the task, who has it, which folder is theirs, what it is based on, its state (waiting, working, handed over, accepted, sent back), and where the result is. You write the line *before* you send somebody, and change it the moment something comes back. Results live in files, never only in a message.
+- **Going on:** read `HANDOFF.md`, `CHANGES.md` and `TEAM.md`, then look into the folders of everything that was working. What is there counts, not what was planned. Accepted work isn't made again.
+- **Somebody doesn't answer or stops halfway:** make sure they have really stopped before anybody else touches their folder. Look at what they left. Then send a new one with the same brief, plus what is already there and what was wrong with it.
+- **The same task fails twice:** the task is wrong and not the agent. Make it smaller, or decide it differently.
 
 **A brief to an agent always contains** (copy this):
 
@@ -341,6 +348,8 @@ They are in `LESSONS.md`: mistakes that were really made, noticed and repaired. 
 - What this job taught is written down for the next one.
 
 # BEGIN
+
+If I say "continue", don't begin anew: `node tools/use.mjs <short-name>`, then go on as chapter 10 says under "When the work is interrupted".
 
 1. Read `PAST.md` (if it exists) and `LESSONS.md`. Not `locked-notes/`.
 2. List your connected tools and what each is good for here.
