@@ -15,10 +15,11 @@ You need a coding agent that runs in a folder on your computer, Node 20 or newer
 ```bash
 git clone https://github.com/xKleja/website-studio
 cd website-studio
-node tools/setup.mjs
 ```
 
-Open your agent in this folder and type `/website`, your thing, and an effort from 1 to 5. Anything else that matters goes into the same line: whom it is for, what must never be in it, your own material, your screens, "surprise me".
+Open your agent in this folder and tell it once: **"Read AGENTS.md and set yourself up."** It knows its own ways best. Restart it if it asks you to.
+
+Then type `/website`, your thing, and an effort from 1 to 5. Anything else that matters goes into the same line: whom it is for, what must never be in it, your own material, your screens, "surprise me".
 
 **Effort is the size, never the quality.** 1 is one thing, said perfectly. 5 is a world. Higher numbers run many agents for a long time and use a lot of your plan, so begin with 1 or 2.
 
@@ -26,7 +27,7 @@ It gets better with the tools you have connected: MCP servers, a browser, your o
 
 **Before you start, know that**
 - it downloads licensed material and installs tools inside the site's folder without asking, unless you say otherwise. It asks before it publishes, spends money or creates an account.
-- `tools/setup.mjs` puts the command, the agents and a small guard (`tools/door.mjs`) where the agent app looks for them. The guard runs before most tool calls in this folder and only looks at whether somebody opens the locked notes. It sends nothing. What setup writes stays on your computer.
+- setting up connects a small guard (`tools/door.mjs`) that runs before most tool calls in this folder. It only looks at whether somebody opens the locked notes, and it sends nothing. If your app can't run such a guard, the locked room is an agreement and not a lock. What setting up writes stays on your computer.
 
 ## How it decides
 
@@ -51,7 +52,7 @@ Every finished site leaves a row in a list of what is used up. The next ten may 
 | `studio/` | the agents and the command |
 | `tools/` | sets up, starts a site, opens the door, keeps what was learned; `node tools/selftest.mjs` tries to break in |
 
-If your agent doesn't know project commands, sub-agents and hooks, say: "Read PROMPT.md and follow it as the director", then your thing and the effort. Nothing guards the door there except the agreement.
+If `/website` doesn't exist in your app, just write the same line without it: the thing and the effort. The agent knows what is meant.
 
 ## Honest limits
 
