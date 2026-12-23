@@ -3,7 +3,7 @@
 // It stops the common ways in and honest accidents. It can't stop an agent that is determined to cheat.
 import path from 'node:path'; import { ROOT, ROOM, isOpen } from './lib.mjs';
 let raw = ''; for await (const c of process.stdin) raw += c; let e; try { e = JSON.parse(raw); } catch { process.exit(0); }
-const i = e.tool_input || {}, tool = e.tool_name || '', who = e.agent_type || '', cwd = e.cwd || ROOT, stop = t => { console.error(t); process.exit(2); };
+const i = e.tool_input || {}, tool = e.tool_name || '', who = String(e.agent_type || '').split(':').pop(), cwd = e.cwd || ROOT, stop = t => { console.error(t); process.exit(2); };
 const shell = tool === 'Bash' || tool === 'PowerShell', low = s => process.platform === 'linux' ? s : s.toLowerCase(), room = low(path.join(ROOT, ROOM));
 const inRoom = f => { if (!f) return false; const a = low(path.resolve(cwd, String(f).replace(/^\/([a-z])\//i, process.platform === 'win32' ? '$1:/' : '/$1/'))); return a === room || a.startsWith(room + path.sep); };
 const base = f => path.basename(String(f || '').replace(/\\/g, '/'));
